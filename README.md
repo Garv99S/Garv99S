@@ -88,7 +88,11 @@ I enjoy solving engineering problems, experimenting with emerging technologies, 
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Garv99S&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=Garv99S&theme=tokyo-night&hide_border=true&area=true"
+  width="100%"
+  alt="Gaurav's GitHub Activity Graph"
+/>
 
 </div>
 
