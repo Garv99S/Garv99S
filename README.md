@@ -129,16 +129,12 @@ I enjoy solving engineering problems, experimenting with emerging technologies, 
 ## 🎓 Education & Achievements
 
 **Master of Science in Data Science and Management**
-
 IIM Indore × IIT Indore | 2024–2026
 
 **Bachelor of Technology — Computer Science and Engineering**
-
 IIIT Bhopal
 
-**Google Cloud Gen AI Academy**
-
-APAC Edition — Cohort 3
+**Google Cloud Gen AI Academy** APAC Edition — Cohort 3
 
 ---
 
